@@ -1,0 +1,2 @@
+Insira os IPs dos seus dispositivos aqui.
+Ex:X.X.X.X
